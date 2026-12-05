@@ -1,0 +1,22 @@
+{
+  "filename": "example.py",
+  "findings_count": 1,
+  "summary": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+  },
+  "findings": [
+    {
+      "tool": "bandit",
+      "type": "B105",
+      "severity": "low",
+      "confidence": "medium",
+      "priority": "low",
+      "message": "Possible hardcoded password string",
+      "line": 3,
+      "suggestion": "Review this pattern and use a safer alternative."
+    }
+  ],
+  "note": "Static analysis only. Submitted code was not executed."
+}
