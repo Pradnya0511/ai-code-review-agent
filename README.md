@@ -60,7 +60,7 @@ ai-code-review-agent/
 
 Step 1: Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://github.com/Pradnya0511/ai-code-review-agent
 
 Step 2: Open the project folder
 
